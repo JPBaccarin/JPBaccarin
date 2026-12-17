@@ -2,9 +2,10 @@
 
 # João Pedro Baccarin
 
-**Full Stack Developer | IoT & Automation**
+**Desenvolvedor Full Stack | IoT e Automação**
 
-Desenvolvimento de software, integração de sistemas e soluções tecnológicas.
+Desenvolvimento de software, integração de sistemas
+e soluções tecnológicas.
 
 <br>
 
@@ -12,88 +13,82 @@ Desenvolvimento de software, integração de sistemas e soluções tecnológicas
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://jpbaccarin.github.io/Portfolio/">
-  <img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=githubpages&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Portfólio-161B22?style=for-the-badge&logo=githubpages&logoColor=white"/>
 </a>
 <a href="https://github.com/JPBaccarin?tab=repositories">
-  <img src="https://img.shields.io/badge/Repositories-161B22?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Repositórios-161B22?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
-<br><br>
-
-![Location](https://img.shields.io/badge/Based_in-Brazil-21262D?style=flat-square)
-![Occupation](https://img.shields.io/badge/Full_Stack-Developer-21262D?style=flat-square)
-![Focus](https://img.shields.io/badge/Focus-Software_Development-21262D?style=flat-square)
 
 </div>
 
 ---
 
-## 01 — About me
+## 01 — Sobre mim
 
 Desenvolvedor Full Stack, formado em Desenvolvimento de Sistemas
 pela ETEC Deputado Salim Sedeh.
 
 Atualmente atuo na Nova Rastreadores, desenvolvendo soluções
-tecnológicas voltadas à automação de processos, integração de
-sistemas, telemetria e análise de dados.
+tecnológicas voltadas à automação de processos, integração
+de sistemas, telemetria e análise de dados.
 
 Meu principal projeto profissional é o NovaHub, uma plataforma
 corporativa já em produção.
 
-Utilizo inteligência artificial como parte do meu fluxo de
-desenvolvimento e tenho interesse em arquitetura de software,
-segurança de aplicações, IA aplicada e desenvolvimento de jogos.
+Tenho interesse em arquitetura de software, segurança de
+aplicações, inteligência artificial aplicada, infraestrutura
+e desenvolvimento de jogos.
 
 ---
 
-## 02 — Tech Stack
+## 02 — Tecnologias
 
 ### Frontend
 
-<img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,html,css,vite&perline=8"/>
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,html,css,vite&perline=10"/>
 
-### Backend & Desktop
+### Backend e desenvolvimento desktop
 
-<img src="https://skillicons.dev/icons?i=py,rust,nodejs,tauri,php,cs&perline=8"/>
+<img src="https://skillicons.dev/icons?i=py,rust,nodejs,tauri,php,cs&perline=10"/>
 
-### Databases
+### Bancos de dados
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&perline=8"/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&perline=10"/>
 
-### Infrastructure & Tools
+### Infraestrutura e ferramentas
 
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,linux,bash,vercel,vscode&perline=8"/>
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,linux,bash,vercel,vscode&perline=10"/>
 
-### Game Development & 3D
+### Desenvolvimento de jogos e modelagem 3D
 
-<img src="https://skillicons.dev/icons?i=unreal,godot,blender&perline=8"/>
+<img src="https://skillicons.dev/icons?i=unreal,godot,blender&perline=10"/>
 
-### Additional Technologies
+### Conhecimentos complementares
 
-![REST API](https://img.shields.io/badge/REST_APIs-21262D?style=flat-square)
+![REST](https://img.shields.io/badge/APIs_REST-21262D?style=flat-square)
 ![PWA](https://img.shields.io/badge/PWA-21262D?style=flat-square)
 ![IoT](https://img.shields.io/badge/IoT-21262D?style=flat-square)
-![Telemetry](https://img.shields.io/badge/Telemetry-21262D?style=flat-square)
-![Serial](https://img.shields.io/badge/Serial_Communication-21262D?style=flat-square)
-![AI](https://img.shields.io/badge/AI--Assisted_Development-21262D?style=flat-square)
+![Telemetria](https://img.shields.io/badge/Telemetria-21262D?style=flat-square)
+![Serial](https://img.shields.io/badge/Comunicação_Serial-21262D?style=flat-square)
+![IA](https://img.shields.io/badge/Desenvolvimento_Assistido_por_IA-21262D?style=flat-square)
 ![BI](https://img.shields.io/badge/Business_Intelligence-21262D?style=flat-square)
 
 ---
 
-## 03 — Featured Projects
+## 03 — Projetos em destaque
 
 ### NovaHub
 
-![Status](https://img.shields.io/badge/Status-In_Production-238636?style=flat-square)
-![Type](https://img.shields.io/badge/Corporate_Software-21262D?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Em_Produção-238636?style=flat-square)
+![Categoria](https://img.shields.io/badge/Software_Corporativo-21262D?style=flat-square)
 
-Plataforma corporativa desenvolvida para a Nova Rastreadores,
-voltada à digitalização de processos internos, centralização
-de informações e análise de indicadores operacionais.
+Plataforma corporativa da Nova Rastreadores, voltada à
+digitalização de processos internos, centralização de
+informações e análise de indicadores operacionais.
 
-### Open Source & Personal Projects
+### Projetos pessoais e acadêmicos
 
-| Project | Description |
+| Projeto | Descrição |
 | :--- | :--- |
 | [TrackerHub](https://github.com/JPBaccarin/TrackerHub) | Ferramenta voltada a dispositivos de rastreamento e telemetria. |
 | [DevStreak](https://github.com/JPBaccarin/DevStreak) | CRM para desenvolvedores, gerenciamento de candidaturas e serviços freelancer. |
@@ -103,28 +98,26 @@ de informações e análise de indicadores operacionais.
 
 ---
 
-## 04 — Areas of Interest
+## 04 — Áreas de interesse
 
-- Software Architecture
-- Full Stack Development
-- Internet of Things & Telemetry
-- Business Intelligence & Data Analytics
-- Software Security
-- Cloud Computing
-- Artificial Intelligence & Automation
-- Game Development & Computer Graphics
+- Arquitetura de software
+- Desenvolvimento Full Stack
+- Internet das Coisas e telemetria
+- Segurança de aplicações
+- Computação em nuvem
+- Inteligência artificial aplicada
+- Automação de processos
+- Análise de dados
+- Desenvolvimento de jogos
+- Computação gráfica
 
 ---
 
-## 05 — GitHub Activity
+## 05 — Atividade no GitHub
 
 <div align="center">
 
-<img width="85%" src="https://streak-stats.demolab.com/?user=JPBaccarin&theme=github-dark-blue&hide_border=true"/>
-
-<br><br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=JPBaccarin&theme=github-dark&hide_border=true&area=true"/>
+<img width="85%" src="https://streak-stats.demolab.com/?user=JPBaccarin&theme=github-dark-blue&hide_border=true&locale=pt_BR"/>
 
 </div>
 
@@ -132,6 +125,6 @@ de informações e análise de indicadores operacionais.
 
 <div align="center">
 
-<sub>João Pedro Baccarin · Brazil</sub>
+<sub>João Pedro Baccarin — Brasil</sub>
 
 </div>
